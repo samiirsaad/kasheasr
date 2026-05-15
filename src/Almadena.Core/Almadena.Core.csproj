@@ -1,0 +1,18 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <AssemblyName>Almadena.Core</AssemblyName>
+    <RootNamespace>Almadena.Core</RootNamespace>
+    <Version>1.0.0</Version>
+    <Authors>Almadena NextGen Team</Authors>
+    <Company>المدينة NextGen</Company>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Newtonsoft.Json" Version="13.0.3" />
+  </ItemGroup>
+
+</Project>

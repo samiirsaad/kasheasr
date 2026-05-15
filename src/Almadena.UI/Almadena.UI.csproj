@@ -1,0 +1,30 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <UseWindowsForms>true</UseWindowsForms>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <ApplicationIcon>resources\icons\almadena.ico</ApplicationIcon>
+    <AssemblyName>AlmadenaNextGen</AssemblyName>
+    <RootNamespace>Almadena.UI</RootNamespace>
+    <Version>1.0.0</Version>
+    <Authors>Almadena NextGen Team</Authors>
+    <Company>المدينة NextGen</Company>
+    <Product>Almadena NextGen POS</Product>
+    <Description>نظام كاشير ومحاسبة للسوق المصري - دفعة واحدة مدى الحياة</Description>
+    <Copyright>© 2025 المدينة NextGen - جميع الحقوق محفوظة</Copyright>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\Almadena.Core\Almadena.Core.csproj" />
+    <ProjectReference Include="..\Almadena.Data\Almadena.Data.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="System.Data.SQLite" Version="1.0.119" />
+    <PackageReference Include="Newtonsoft.Json" Version="13.0.3" />
+  </ItemGroup>
+
+</Project>
